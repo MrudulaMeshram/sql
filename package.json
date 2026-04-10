@@ -1,0 +1,21 @@
+{
+  "name": "sql",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Mrudula",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "i": "^0.3.7",
+    "mysql2": "^3.21.1",
+    "npm": "^11.12.1",
+    "uuid": "^13.0.0"
+  }
+}
